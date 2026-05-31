@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BEATLOCK 🎸</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(#111, #000);
+  font-family: monospace;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#menu {
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+select, button {
+  padding: 8px 16px;
+  font-family: monospace;
+  cursor: pointer;
+}
+
+canvas {
+  display: none;
+  background: #0b0b0b;
+}
+</style>
+</head>
+
+<body>
+
+<div id="menu">
+  <h2>BEATLOCK 🎸</h2>
+
+  <select id="songSelect">
+    <option value="music/SEASON 1- opening.mp3">Season 1 Opening</option>
+    <option value="music/Judgement.mp3">Judgement</option>
+    <option value="music/One by Snow Man.mp3">One by Snow</option>
+    <option value="music/No Charisma.mp3">No Charisma</option>
+    <option value="music/BLUELOCK (Main Theme).mp3">Main Theme</option>
+    <option value="music/BLUELOCK VS. U-20 JAPAN.mp3">Vs Japan</option>
+    <option value="music/FRIENdSTER Isagi & Bachira.mp3">Bachira</option>
+    <option value="music/Numbness.mp3">Numbness</option>
+  </select>
+
+  <select id="difficulty">
+    <option value="easy">Easy</option>
+    <option value="normal" selected>Normal</option>
+    <option value="hard">Hard</option>
+  </select>
+
+  <button id="startBtn">START GAME</button>
+</div>
+
+<canvas id="game" width="400" height="600"></canvas>
+
+<script src="main.js"></script>
+<script src="character.js"></script>
+</body>
+</html>
